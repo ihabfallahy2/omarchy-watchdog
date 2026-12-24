@@ -27,7 +27,7 @@ ShellRoot {
             }
             Row {
               y: 124; spacing: 8
-              Repeater { model: [22, 30]
+              Repeater { model: [16, 30]
                 Figure { required property int modelData; width: modelData; height: modelData; manual: true; clock: 1.05
                   figure: d.figure; level: d.level; asleep: d.asleep; joy: d.joy; tint: "#f0c4a8" } }
             }

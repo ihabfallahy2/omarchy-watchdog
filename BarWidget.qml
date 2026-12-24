@@ -75,7 +75,7 @@ BarWidget {
       spacing: Style.space(4)
       Figure {
         id: icon
-        width: Style.bar.iconSlot + 2; height: width
+        width: Style.bar.iconCanvas; height: width      // the space the bar gives its own icons
         lazy: true
         level: root.level; asleep: root.watch ? root.watch.asleep : false
         art: root.watch ? root.watch.art : null; figure: root.watch ? root.watch.figure : root.prefs.figure; tint: root.tint
