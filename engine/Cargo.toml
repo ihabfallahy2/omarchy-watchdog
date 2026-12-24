@@ -1,0 +1,21 @@
+[package]
+name = "watchdog-engine"
+version = "2.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[[bin]]
+name = "watchdog"
+path = "src/main.rs"
+
+# The only dependency: safe Linux system calls, so the engine itself needs no unsafe code.
+[dependencies]
+rustix = { version = "1", default-features = false, features = ["std", "fs", "process", "param"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

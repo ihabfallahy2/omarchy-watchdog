@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "ihabfa.watchdog",
+  "name": "Watchdog",
+  "version": "2.1.0",
+  "author": "ihabfa",
+  "license": "MIT",
+  "repository": "https://github.com/ihabfallahy2/omarchy-watchdog",
+  "description": "A quiet guard in the bar: it watches processor, memory, graphics, temperatures, storage and battery, tells you what is wrong and helps you fix it",
+  "kinds": ["service", "bar-widget"],
+  "entryPoints": { "service": "Service.qml", "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Watchdog",
+    "description": "A quiet guard for your computer's health",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
